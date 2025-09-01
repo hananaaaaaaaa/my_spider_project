@@ -1,0 +1,3 @@
+spider_env/
+*.db
+__pycache__/
